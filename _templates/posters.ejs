@@ -1,0 +1,37 @@
+```{=html}
+<%
+const years = [];
+for (const item of items) {
+  let y = years.find(x => x.year === item.year);
+  if (!y) { y = { year: item.year, entries: [] }; years.push(y); }
+  y.entries.push(item);
+}
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const boldPi = s => esc(s).replace(/Agawu A/g, "<strong>Agawu A</strong>");
+%>
+<% for (const y of years) { %>
+<section class="output-year">
+  <h2 id="y<%- y.year %>"><%- y.year %></h2>
+  <% for (const e of y.entries) { %>
+  <article class="output-entry">
+    <p class="output-kind"><%- e.kind %><% if (e.status) { %> <span class="output-status"><%- e.status %></span><% } %></p>
+    <h3 class="output-title"><%- e.title %></h3>
+    <p class="output-authors"><%= boldPi(e.authors) %></p>
+    <p class="output-venue"><em><%- e.venue %></em><% if (e.location) { %>, <%- e.location %><% } %>, <%- e.year %></p>
+    <% if (e.abstract) { %>
+    <details class="output-abstract">
+      <summary>Read abstract</summary>
+      <p><%- e.abstract %></p>
+    </details>
+    <% } %>
+    <% if (e.pdf || e.project) { %>
+    <p class="output-links">
+      <% if (e.pdf) { %><a class="btn btn-sm btn-outline-primary" href="<%- e.pdf %>">Poster (PDF)</a><% } %>
+      <% if (e.project) { %><a class="output-project" href="projects/<%- e.project %>.html">Project: <%- e["project-title"] || e.project %></a><% } %>
+    </p>
+    <% } %>
+  </article>
+  <% } %>
+</section>
+<% } %>
+```

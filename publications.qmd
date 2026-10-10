@@ -131,17 +131,11 @@ Uy JD, **Agawu A**. Screening is not as simple as it may seem. *Pediatrics*. 201
 
 ---
 
-## Selected Abstracts & Presentations
+## Abstracts and Presentations
 
-::: {.callout-note appearance="minimal" icon=false}
-### Recent Presentations
+Conference abstracts, posters, and oral presentations now have their own page, with abstracts and poster PDFs where available.
 
-**Agawu A**, Caesar R, Frey M, Kelley-Quon L. A qualitative analysis of at-home central venous catheter (CVC) care by caregivers of children with intestinal failure. *Translational Science Meeting*, 2025.
-
-**Agawu A**, Chaiyachati BH, Radack J, Duncan AF, Ellison A. Frequency and Change Patterns of Race and Other Demographic Data in the Electronic Medical Record. *Pediatric Academic Societies*, 2022.
-
-**Agawu A**, Nortey N, Jacobs C, Zebrowski A, Lin M, Glassberg J. Association Between Episodic Cough and Wheeze and Health Care Utilization in Adults with Sickle Cell Disease. *American Thoracic Society International Conference*, 2022.
-:::
+[View abstracts and posters](posters.qmd){.btn .btn-outline-primary}
 
 ---
 

@@ -1,0 +1,15 @@
+---
+title: "International Intestinal Failure Registry"
+subtitle: "A multi-center registry supporting comparative outcomes research"
+description: "An international registry of pediatric intestinal failure cases that supports comparative outcomes research."
+categories: ["Intestinal Failure Outcomes"]
+study:
+  order: 4
+  theme: "Intestinal Failure Outcomes"
+  theme-anchor: out-if
+  role: "Site Principal Investigator"
+  team:
+    - "Parastou Khalessi Hosseini"
+---
+
+An international registry of pediatric intestinal failure cases that supports comparative outcomes research.

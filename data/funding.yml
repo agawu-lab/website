@@ -1,0 +1,67 @@
+# One entry per award. status: current or past.
+# Leave amount blank to list an award without a dollar figure.
+# project-slug links the award to a page in projects/ (optional).
+
+- status: current
+  title: "Institutional Career Development Core (KL2)"
+  role: "KL2 Mentored Career Development Scholar"
+  pis: "Siegel SJ, Burner ERE"
+  type: "Federal"
+  source: "NIH NCATS, through the Southern California Clinical and Translational Science Institute (SC CTSI)"
+  number: "KL2TR001854"
+  period: "Jul 2024 – Mar 2027"
+  amount: "$115,000 (current year)"
+  note: "75% effort"
+  project-title: "CO-PIF Research Repository"
+  project-slug: "co-pif"
+
+- status: current
+  title: "NASPGHAN Foundation/Alcresta Research Award for the Study of Nutrition related to Fatty Acids, Short Bowel Syndrome & Intestinal Failure"
+  role: "Principal Investigator"
+  type: "Foundation"
+  source: "NASPGHAN Foundation / Alcresta"
+  number: ""
+  period: "Dec 2026 – Dec 2028"
+  amount: "$170,000"
+  project-title: "CompanIF"
+  project-slug: "companif"
+
+- status: current
+  title: "LIFT-UP adolescent social-network pilot"
+  role: "Pilot Principal Investigator"
+  type: "Federal"
+  source: "NIH NIDDK, through the UCLA LIFT-UP program"
+  number: "U24DK132746"
+  period: "Jun 2026 – May 2027"
+  amount: "$45,000"
+  project-title: "LIFT-UP pilot"
+  project-slug: "lift-up"
+
+- status: current
+  title: "NIH Loan Repayment Program"
+  role: "Recipient"
+  type: "Federal"
+  source: "National Institutes of Health"
+  number: ""
+  period: "Jul 2026 – Jun 2028"
+  amount: ""
+
+- status: past
+  title: "Clinical Epidemiology Training in Gastroenterology (T32)"
+  role: "T32 Trainee"
+  pis: "Lewis JD"
+  type: "Federal"
+  source: "NIH NIDDK"
+  number: "T32DK007740-24S1"
+  period: "Jul 2020 – Jun 2023"
+  amount: ""
+
+- status: past
+  title: "Asbestos Fate, Exposure, Remediation, and Adverse Health Effects (minority supplement)"
+  role: "Co-investigator"
+  pis: "Blair IK"
+  type: "Federal"
+  source: "NIH NIEHS"
+  number: "3P42ES023720-01S1"
+  period: "2015 – 2016"
+  amount: ""

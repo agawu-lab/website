@@ -1,0 +1,59 @@
+---
+title: "Short title of the exercise"
+description: "One sentence on the question the chart answers."
+date: 2026-11-01
+categories: [Data visualization]
+# Copy this file into posts/, rename it YYYY-MM-short-name.qmd, and fill it in.
+# Files that start with an underscore are not published.
+# Render locally (quarto render) and commit the _freeze folder so the site
+# can publish the chart without re-running R.
+---
+
+## The data
+
+Where the data come from, with a link, and what one row represents.
+
+## The question
+
+## The chart
+
+```{r}
+#| label: setup
+#| message: false
+
+library(tidyverse)
+library(here)
+library(janitor)
+
+dat <- read_csv(here("readers-corner", "posts", "data", "example.csv")) |>
+  clean_names()
+```
+
+```{r}
+#| label: fig-main
+#| fig-cap: "Caption that states the takeaway."
+#| fig-width: 8
+#| fig-height: 5
+
+# ClearViz typography: Poppins for titles, Source Sans 3 for everything else.
+dat |>
+  ggplot(aes(x = x, y = y)) +
+  geom_point(colour = "#6691ad") +
+  labs(
+    title = "Title that states the finding",
+    subtitle = "What is plotted, in plain words",
+    x = NULL,
+    y = NULL,
+    caption = "Source: "
+  ) +
+  theme_minimal(base_family = "Source Sans 3", base_size = 14) +
+  theme(
+    plot.title = element_text(family = "Poppins", face = "bold"),
+    plot.title.position = "plot",
+    panel.grid.minor = element_blank()
+  )
+```
+
+## What we learned
+
+## What we would try next

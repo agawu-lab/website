@@ -1,0 +1,26 @@
+<header id="title-block-header" class="quarto-title-block default study-header">
+$if(study.theme)$
+<p class="study-tags"><span class="study-tag-label">Theme</span><a href="../projects.html#$study.theme-anchor$">$study.theme$</a></p>
+$endif$
+<h1 class="title">$title$</h1>
+$if(subtitle)$
+<p class="subtitle lead">$subtitle$</p>
+$endif$
+<dl class="study-fields">
+$if(study.role)$
+<div><dt>Role</dt><dd>$study.role$</dd></div>
+$endif$
+$if(study.period)$
+<div><dt>Period</dt><dd>$study.period$</dd></div>
+$endif$
+$if(study.total)$
+<div><dt>Total funding</dt><dd>$study.total$</dd></div>
+$endif$
+$if(study.effort)$
+<div><dt>Effort</dt><dd>$study.effort$</dd></div>
+$endif$
+$if(study.team)$
+<div><dt>Team</dt><dd>$for(study.team)$$study.team$$sep$, $endfor$</dd></div>
+$endif$
+</dl>
+</header>

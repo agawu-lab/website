@@ -145,3 +145,144 @@ blockquote { border-left: 4px solid $gold; padding-left: 1rem; margin-left: 0; c
 
 .highlight { background-color: rgba(222,182,5,0.25); padding: 0.1rem 0.3rem; border-radius: 0.2rem; }
 .accent { color: $cerise; }
+
+// ---------------------------------------------------------------------------
+// 2026 refresh: project pages, people, funding, posters, news
+// ---------------------------------------------------------------------------
+
+// Small mono label used for tags, kinds and dates
+@mixin eyebrow {
+  font-family: "Source Code Pro", monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+// Project page header (USC Chan layout): theme tag, title, labelled fields
+.study-header {
+  margin-bottom: 1.75rem;
+  .title { margin-top: 0.35rem; }
+}
+.study-tags {
+  @include eyebrow;
+  margin-bottom: 0;
+  .study-tag-label { color: lighten($dark-text, 25%); margin-right: 0.6rem; }
+  a { color: $cerise; text-decoration: none; border-bottom: 2px solid $gold; &:hover { color: $dark-text; } }
+}
+.study-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 1.1rem 1.25rem;
+  background: #fff;
+  border: 1px solid #e2e9ee;
+  border-top: 4px solid $gold;
+  border-radius: 0.5rem;
+  &:empty { display: none; }
+  div { min-width: 0; }
+  dt { @include eyebrow; color: lighten($dark-text, 25%); }
+  dd { margin: 0.15rem 0 0; font-weight: 600; }
+}
+.award-number { font-family: "Source Code Pro", monospace; font-size: 0.9rem; white-space: nowrap; }
+.award-amount { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table-responsive { overflow-x: auto; }
+
+// Research index cards
+.project-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.project-list .project-card { margin: 0; display: flex; flex-direction: column; }
+.project-title { font-size: 1.1rem; margin: 0 0 0.5rem; a { color: $dark-text; text-decoration: none; &:hover { color: $cerise; } } }
+.project-desc { margin-bottom: 0.75rem; }
+.project-meta { @include eyebrow; text-transform: none; letter-spacing: 0; font-weight: 400; color: lighten($dark-text, 20%); margin: auto 0 0; }
+
+// Home: research areas and news
+.area-card {
+  background: #fff; border: 1px solid #e2e9ee; border-top: 4px solid $blue; border-radius: 0.5rem; padding: 1.25rem;
+  h4 { font-size: 1.05rem; margin-top: 0; a { color: $dark-text; text-decoration: none; &:hover { color: $cerise; } } }
+  p:last-child { margin-bottom: 0; }
+}
+.news-item {
+  background: #fff; border: 1px solid #e2e9ee; border-radius: 0.5rem; padding: 1.25rem 1.5rem; margin: 1rem 0;
+  h3 { margin-top: 0.4rem; color: $dark-text; font-size: 1.2rem; }
+  p:last-child { margin-bottom: 0; }
+}
+.news-label { @include eyebrow; color: $cerise; }
+.site-updated { @include eyebrow; text-transform: none; font-weight: 400; color: lighten($dark-text, 25%); margin-top: 2.5rem; }
+
+// People
+.people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.person {
+  display: flex; gap: 0.9rem; align-items: flex-start;
+  background: #fff; border: 1px solid #e2e9ee; border-radius: 0.5rem; padding: 1rem;
+}
+.person-photo {
+  flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%;
+  object-fit: cover; object-position: center top;
+}
+.person-initials {
+  display: flex; align-items: center; justify-content: center;
+  background: $tint; border: 1px solid $pale-blue; color: #41708f;
+  font-family: "Poppins", sans-serif; font-weight: 700; font-size: 1.25rem;
+}
+.person-body { min-width: 0; }
+.person-name { font-size: 1.02rem; margin: 0 0 0.2rem; color: $dark-text; a { color: inherit; } }
+.person-credentials { font-weight: 600; }
+.person-role { margin: 0; font-weight: 600; color: $dark-green; font-size: 0.95rem; }
+.person-affil { margin: 0.1rem 0 0; font-size: 0.9rem; color: lighten($dark-text, 15%); }
+.person-projects { margin: 0.4rem 0 0; font-size: 0.85rem; }
+
+// Funding table
+.funding-table {
+  td, th { vertical-align: top; }
+  .award-title { min-width: 16rem; strong { display: block; } }
+  .award-role { display: block; font-size: 0.9rem; color: lighten($dark-text, 15%); margin-top: 0.2rem; }
+  .award-project { display: inline-block; font-size: 0.9rem; margin-top: 0.2rem; }
+  .award-period { white-space: nowrap; }
+}
+
+// Abstracts and posters
+.output-entry { padding: 1.1rem 0; border-bottom: 1px solid #e2e9ee; &:last-child { border-bottom: none; } }
+.output-kind { @include eyebrow; color: #41708f; margin: 0; }
+.output-status { color: $cerise; margin-left: 0.5rem; }
+.output-title { font-size: 1.08rem; margin: 0.3rem 0; color: $dark-text; }
+.output-authors, .output-venue { margin: 0; font-size: 0.97rem; }
+.output-abstract {
+  margin-top: 0.6rem;
+  summary { cursor: pointer; font-weight: 600; color: #41708f; }
+  p { margin: 0.6rem 0 0; padding: 0.9rem 1rem; background: $tint; border-radius: 0.5rem; }
+}
+.output-links { margin: 0.7rem 0 0; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; font-size: 0.92rem; }
+.output-list { padding-left: 1.1rem; li { margin-bottom: 0.6rem; } }
+
+@media (max-width: 576px) {
+  .study-fields { grid-template-columns: 1fr; }
+}
+
+.person-projects a { display: block; }
+
+// Tables that turn into stacked cards on phones, so nothing is cut off sideways
+@media (max-width: 768px) {
+  table.stack-on-phone {
+    display: block; border: none; margin-bottom: 0;
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    tbody { display: block; }
+    tr {
+      display: block; background: #fff; border: 1px solid #e2e9ee; border-top: 4px solid $gold;
+      border-radius: 0.5rem; padding: 0.9rem 1rem; margin-bottom: 1rem;
+    }
+    td {
+      display: block; border: none; padding: 0.2rem 0; text-align: left; white-space: normal;
+      &:empty { display: none; }
+      &[data-label]::before {
+        content: attr(data-label); display: block;
+        font-family: "Source Code Pro", monospace; font-size: 0.72rem; font-weight: 600;
+        letter-spacing: 0.06em; text-transform: uppercase; color: lighten($dark-text, 25%); margin-top: 0.5rem;
+      }
+    }
+    .award-title { min-width: 0; }
+  }
+}
+
+// Home: a future research area reads as planned, not active (dashed gold edge)
+.area-future { border-top: 4px dashed $gold; background: transparent; }

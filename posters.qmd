@@ -1,0 +1,15 @@
+---
+title: "Abstracts and Posters"
+subtitle: "Conference abstracts, posters, and oral presentations"
+toc: false
+listing:
+  id: poster-list
+  contents: data/posters.yml
+  template: _templates/posters.ejs
+  sort: false
+---
+
+Work presented at scientific meetings, newest first. Where available, each entry includes the abstract and a PDF of the poster.
+
+::: {#poster-list}
+:::

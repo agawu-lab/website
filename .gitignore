@@ -1,7 +1,6 @@
 # Quarto
 /.quarto/
 /_site/
-/_freeze/
 
 # OS files
 .DS_Store

@@ -1,0 +1,15 @@
+---
+title: "Reader's Corner"
+subtitle: "A monthly article review or data visualization exercise"
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [date, title, description, categories]
+  date-format: "MMMM D, YYYY"
+  feed: true
+---
+
+Once a month we post either a short review of a paper worth reading or a data visualization exercise in the spirit of TidyTuesday.

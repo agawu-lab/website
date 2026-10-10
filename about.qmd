@@ -1,6 +1,6 @@
 ---
 title: "About"
-subtitle: "Meet the team and learn about our mission"
+subtitle: "Principal investigator, training, and contact"
 toc: true
 ---
 
@@ -51,7 +51,7 @@ His research focuses on understanding and improving clinical outcomes for childr
 | 2019-2022 | Fellowship, Pediatric Gastroenterology | Children's Hospital of Philadelphia |
 | 2020-2023 | T32 Trainee | Perelman School of Medicine, University of Pennsylvania |
 | 2023-2024 | Advanced Pediatric Nutrition Fellowship | Children's Hospital Los Angeles |
-| 2025-present | KL2 Mentored Career Development Scholar | SC CTSI |
+| 2024-present | KL2 Mentored Career Development Scholar | SC CTSI |
 
 ---
 

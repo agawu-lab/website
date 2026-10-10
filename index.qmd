@@ -12,55 +12,55 @@ toc: false
 
 We are a research group at **Children's Hospital Los Angeles** and **USC Keck School of Medicine** focused on improving clinical outcomes for children with Gastrointestinal Chronic Complex Conditions (GI CCCs).
 
-Our work combines **clinical epidemiology**, **caregiver-centered outcomes research**, and **data science** to understand and address the challenges facing pediatric patients with intestinal failure and their families.
-
-[Learn More About Our Research](#research-focus){.btn .btn-primary}
+[Explore Our Research](projects.qmd){.btn .btn-primary}
 [View Publications](publications.qmd){.btn .btn-outline-primary}
 
 :::
 :::
 
-## Research Focus {#research-focus}
+## Research Overview
 
-::: {.grid}
+Our work combines **clinical epidemiology**, **caregiver-centered outcomes research**, and **data science** to understand and address the challenges facing pediatric patients with intestinal failure and their families.
 
-::: {.g-col-12 .g-col-md-4}
-### Clinical Outcomes in Pediatric Intestinal Failure
-Understanding disease patterns, outcomes, and risk factors in pediatric intestinal failure using detailed clinical phenotyping.
+### Current Research Areas
+
+::: {.grid .area-grid}
+
+::: {.g-col-12 .g-col-md-4 .area-card}
+#### [Intestinal Failure Outcomes](projects.qmd#out-if)
+Clinical and translational work on outcomes in pediatric intestinal failure and home parenteral nutrition.
 :::
 
-::: {.g-col-12 .g-col-md-4}
-### Measuring and Mitigating Caregiver Strain
-Measuring and developing interventions to address the burden experienced by families caring for children with chronic complex conditions.
+::: {.g-col-12 .g-col-md-4 .area-card}
+#### [Patient- and Caregiver-Reported Outcomes](projects.qmd#pro-gi)
+Developing, validating, and applying patient- and caregiver-reported outcome measures across pediatric GI conditions.
 :::
 
-::: {.g-col-12 .g-col-md-4}
-### Non-Invasive Measurement of GI Physiology
+::: {.g-col-12 .g-col-md-4 .area-card}
+#### [Obesity and Hepatobiliary Disease](projects.qmd#ob-hep)
+Pediatric obesity, GLP-1 exposure, and gallstone and hepatobiliary outcomes.
+:::
+
+:::
+
+### Future Area of Research
+
+::: {.area-card .area-future}
+#### [Non-Invasive Measurement of GI Physiology](projects.qmd#img-gi)
 Developing and validating low-impact methods to assess gastrointestinal function in pediatric patients.
 :::
 
+## Recent News
+
+::: {.news-item}
+[New · September 2026]{.news-label}
+
+### CompanIF funded by the NASPGHAN Foundation/Alcresta Research Award
+
+The two-year award supports co-designing a home care work-system consult with caregivers of children with intestinal failure and their clinicians at the CHLA Intestinal Rehabilitation Center.
+
+[Read about CompanIF](projects/companif.qmd)
 :::
-
----
-
-## Current Projects
-
-::: {.callout-note appearance="minimal"}
-### Clinical Outcome in Pediatric Intestinal Failure (CO-PIF) Registry
-Single center registry study examining outcomes in pediatric intestinal failure patients. Pending participation in the International Intestinal Failure Registry.
-:::
-
-::: {.callout-note appearance="minimal"}
-### Validity of the CGSQ-SF11 in Chronic Gastrointestinal Conditions
-Validating the Caregiver Strain Questionnaire Short Form for use in families of children with complex gastrointestinal conditions.
-:::
-
-::: {.callout-note appearance="minimal"}
-### Low-Impact Pediatric Gastric Content Volume Estimation
-Evaluating the feasibility of Gastric Content Volume Estimation using MRI techniques.
-:::
-
----
 
 ## Principal Investigator
 
@@ -73,32 +73,31 @@ Evaluating the feasibility of Gastric Content Volume Estimation using MRI techni
 ::: {.g-col-12 .g-col-md-8}
 ### Atu Agawu, MD, MPH, MSCE
 
-**Assistant Professor of Clinical Pediatrics**
-Children's Hospital Los Angeles
+**Assistant Professor of Clinical Pediatrics**\
+Children's Hospital Los Angeles\
 USC Keck School of Medicine
 
 Dr. Agawu is a pediatric gastroenterologist and clinical epidemiologist whose research focuses on improving outcomes for children with intestinal failure and understanding the experiences of their caregivers.
 
 [Read Full Bio](about.qmd){.btn .btn-sm .btn-outline-secondary}
+[Meet the Team](people.qmd){.btn .btn-sm .btn-outline-secondary}
 :::
 
 :::
 
----
+## Collaboration
 
-## Contact
-
-Interested in collaborating or learning more about our work?
+We welcome collaborations with researchers, clinicians, and patient advocates interested in improving outcomes for children with GI CCCs and their families.
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
 **Email:** [agawulab@chla.usc.edu](mailto:agawulab@chla.usc.edu)
 
-**Location:**
-Children's Hospital Los Angeles
-Intestinal Rehabilitation Center
-4650 Sunset Blvd
+**Location:**\
+Children's Hospital Los Angeles\
+Intestinal Rehabilitation Center\
+4650 Sunset Blvd\
 Los Angeles, CA 90027
 :::
 
@@ -110,4 +109,8 @@ Los Angeles, CA 90027
 - [The Saban Research Institute](https://www.chla.org/research)
 :::
 
+:::
+
+::: {.site-updated}
+Updated October 2026
 :::

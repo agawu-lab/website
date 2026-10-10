@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "images/headshot.jpg"
+    - "images/people/*"
+    - "posters/files/*.pdf"
 
 website:
   title: "Agawu Lab"
@@ -10,18 +14,29 @@ website:
   navbar:
     background: "#2d2e2f"
     foreground: "#FFFFFF"
-    logo: images/logo.png
     left:
       - href: index.qmd
         text: Home
-      - href: publications.qmd
-        text: Publications
       - href: projects.qmd
-        text: Projects
-      - href: about.qmd
-        text: About
-      - href: cv.qmd
-        text: CV
+        text: Research
+      - href: people.qmd
+        text: People
+      - href: funding.qmd
+        text: Funding
+      - text: Publications
+        menu:
+          - href: publications.qmd
+            text: Papers, chapters and patents
+          - href: posters.qmd
+            text: Abstracts and posters
+      - href: readers-corner/index.qmd
+        text: "Reader's Corner"
+      - text: About
+        menu:
+          - href: about.qmd
+            text: About
+          - href: cv.qmd
+            text: CV
     right:
       - icon: envelope
         href: mailto:agawulab@chla.usc.edu
@@ -30,7 +45,7 @@ website:
 
   page-footer:
     left: |
-      &copy; 2025 Agawu Lab | Children's Hospital Los Angeles
+      &copy; 2026 Agawu Lab | Children's Hospital Los Angeles
     center: |
       Visual identity: [ClearViz](https://github.com/cararthompson/clearviz) by [Cara Thompson](https://www.cararthompson.com/)
     right: |

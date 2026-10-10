@@ -1,0 +1,40 @@
+```{=html}
+<%
+const sections = [
+  { key: "current", label: "Current support" },
+  { key: "past", label: "Past support" }
+];
+%>
+<% for (const sec of sections) {
+     const rows = items.filter(i => i.status === sec.key);
+     if (!rows.length) continue;
+     const showAmount = rows.some(r => r.amount);
+%>
+<section class="funding-group">
+  <h2 id="<%- sec.key %>"><%- sec.label %></h2>
+  <div class="table-responsive">
+  <table class="table funding-table stack-on-phone">
+    <thead>
+      <tr><th>Award</th><th>Type</th><th>Source</th><th>Number</th><th>Period</th><% if (showAmount) { %><th class="award-amount">Amount</th><% } %></tr>
+    </thead>
+    <tbody>
+    <% for (const r of rows) { %>
+      <tr>
+        <td class="award-title">
+          <strong><%- r.title %></strong>
+          <span class="award-role">Role: <%- r.role %><% if (r.pis) { %> · PI: <%- r.pis %><% } %><% if (r.note) { %> · <%- r.note %><% } %></span>
+          <% if (r["project-slug"]) { %><a class="award-project" href="projects/<%- r["project-slug"] %>.html">Project: <%- r["project-title"] %></a><% } %>
+        </td>
+        <td data-label="Type"><%- r.type %></td>
+        <td data-label="Source"><%- r.source %></td>
+        <td class="award-number" data-label="Number"><%- r.number || "" %></td>
+        <td class="award-period" data-label="Period"><%- r.period %></td>
+        <% if (showAmount) { %><td class="award-amount" data-label="Amount"><%- r.amount || "" %></td><% } %>
+      </tr>
+    <% } %>
+    </tbody>
+  </table>
+  </div>
+</section>
+<% } %>
+```
