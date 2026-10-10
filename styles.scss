@@ -286,3 +286,17 @@ blockquote { border-left: 4px solid $gold; padding-left: 1rem; margin-left: 0; c
 
 // Home: a future research area reads as planned, not active (dashed gold edge)
 .area-future { border-top: 4px dashed $gold; background: transparent; }
+
+// Tools page (stacked entries with a "Read more" toggle)
+.tool-entry { padding: 0.5rem 0 1.75rem; }
+.tool-entry + .tool-entry { border-top: 1px solid #e2e9ee; }
+.tool-name { margin-top: 1.5rem; }
+.tool-tagline { font-size: 1.15rem; font-weight: 600; color: $dark-green; margin-bottom: 0.5rem; }
+.tool-links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
+.tool-more {
+  background: #fff; border: 1px solid #e2e9ee; border-radius: 0.5rem; padding: 0.9rem 1.25rem;
+  summary { cursor: pointer; font-weight: 600; color: #41708f; }
+  h3 { font-size: 1.05rem; margin: 1.1rem 0 0.5rem; }
+  ul { padding-left: 1.1rem; margin-bottom: 0; li { margin-bottom: 0.4rem; } }
+  p:last-child { margin-bottom: 0; }
+}

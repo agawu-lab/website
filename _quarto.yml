@@ -29,6 +29,8 @@ website:
             text: Papers, chapters and patents
           - href: posters.qmd
             text: Abstracts and posters
+      - href: tools.qmd
+        text: Tools
       - href: readers-corner/index.qmd
         text: "Reader's Corner"
       - text: About

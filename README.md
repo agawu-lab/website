@@ -11,6 +11,7 @@ Quarto website. Pushing to `main` rebuilds and publishes the site.
 | An abstract or poster | `data/posters.yml`; put the PDF in `posters/files/` |
 | A project page | the matching file in `projects/` (copy one to add a new project) |
 | The themes on the Research page | `projects.qmd` |
+| A tool on the Tools page | `data/tools.yml` |
 | A Reader's Corner post | copy a `_template-*.qmd` from `readers-corner/` into `readers-corner/posts/` |
 | Navigation, footer, site title | `_quarto.yml` |
 

@@ -1,0 +1,29 @@
+```{=html}
+<% for (const t of items) { %>
+<article class="tool-entry">
+  <h2 class="tool-name"><%- t.name %></h2>
+  <% if (t.tagline) { %><p class="tool-tagline"><%- t.tagline %></p><% } %>
+  <% if (t.summary) { %><p><%- t.summary %></p><% } %>
+  <% if (t.links && t.links.length) { %>
+  <p class="tool-links">
+    <% t.links.forEach((l, i) => { %><a class="btn <%- i === 0 ? 'btn-primary' : 'btn-outline-primary' %>" href="<%- l.url %>"><%- l.label %></a><% }) %>
+  </p>
+  <% } %>
+  <% if ((t.features && t.features.length) || t.technical) { %>
+  <details class="tool-more">
+    <summary>Read more</summary>
+    <% if (t.features && t.features.length) { %>
+    <h3>Key features</h3>
+    <ul>
+      <% for (const f of t.features) { %><li><strong><%- f.name %>.</strong> <%- f.detail %></li><% } %>
+    </ul>
+    <% } %>
+    <% if (t.technical) { %>
+    <h3>Technical details</h3>
+    <p><%- t.technical %></p>
+    <% } %>
+  </details>
+  <% } %>
+</article>
+<% } %>
+```
