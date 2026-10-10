@@ -24,8 +24,20 @@ Each data file starts with a comment that explains its fields.
 - Leave `amount:` blank to list an award without a dollar figure.
 - Reader's Corner posts that run R code: render locally with `quarto render` and commit the `_freeze/` folder, because the publishing workflow does not run R.
 
-## Preview locally
+## Working in Positron
 
-```
-quarto preview
-```
+The loop for any change, large or small:
+
+1. **Open the project.** File > Open Folder, then choose this folder.
+2. **Get the latest.** Open the Source Control view (branch icon in the left bar), then `...` > Pull.
+3. **Start a branch.** Click the branch name in the bottom-left corner, choose "Create new branch", and name it for the change (for example `add-poster-pdfs`). Leave `main` alone: it is what the public sees.
+4. **Edit and preview.** Open a `.qmd` file and click Preview in the editor toolbar, or run `quarto preview` in the Terminal. The site opens in the Viewer and refreshes each time you save.
+5. **Commit.** In Source Control, click a changed file to see exactly what changed, stage the files with `+`, write a one-line message, and click Commit.
+6. **Push.** Click Publish Branch the first time, Sync Changes after that. Sign in to GitHub in the browser if Positron asks.
+7. **Publish.** On GitHub, open a pull request from your branch into `main` and merge it. The merge rebuilds and publishes agawulab.com within a few minutes.
+
+Good to know:
+
+- The rendered site goes to `docs/`, which Git ignores. GitHub builds its own copy when you merge, so you never commit rendered pages.
+- If a preview looks stale, stop it and run `quarto render` once.
+- Changed your mind before committing? In Source Control, the curved arrow next to a file discards your edits to it.
