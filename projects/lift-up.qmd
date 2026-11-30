@@ -1,0 +1,25 @@
+---
+title: "LIFT-UP Adolescent Social-Network Pilot"
+subtitle: "Social networks in pediatric obesity"
+description: "A pilot study of adolescents' social networks in pediatric obesity, supported by the UCLA LIFT-UP program."
+categories: ["Obesity and Hepatobiliary Disease"]
+study:
+  order: 1
+  theme: "Obesity and Hepatobiliary Disease"
+  theme-anchor: ob-hep
+  role: "Pilot Principal Investigator"
+  period: "Jun 2026 – May 2027"
+  total: "$45,000"
+  team:
+    - "Alaina P. Vidmar"
+    - "Parastou Khalessi Hosseini"
+    - "Monna Wei"
+  funder: "NIH NIDDK (UCLA LIFT-UP)"
+  awards:
+    - type: "Federal"
+      source: "NIH NIDDK, through the UCLA LIFT-UP program"
+      number: "U24DK132746"
+      amount: "$45,000"
+---
+
+A pilot study of adolescents' social networks in pediatric obesity, supported by a pilot award from the UCLA LIFT-UP program.

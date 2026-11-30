@@ -1,83 +1,75 @@
 ---
-title: "Projects"
-subtitle: "Research projects and data analysis portfolio"
+title: "Research"
+subtitle: "Themes and the projects within them"
 toc: true
+toc-depth: 2
+listing:
+  - id: list-out-if
+    contents: "projects/*.qmd"
+    template: _templates/projects.ejs
+    include:
+      categories: "Intestinal Failure Outcomes"
+  - id: list-pro-gi
+    contents: "projects/*.qmd"
+    template: _templates/projects.ejs
+    include:
+      categories: "Patient- and Caregiver-Reported Outcomes"
+  - id: list-ob-hep
+    contents: "projects/*.qmd"
+    template: _templates/projects.ejs
+    include:
+      categories: "Obesity and Hepatobiliary Disease"
 ---
 
-## Active Research Projects
+Our current work is organized into three themes. Each project has its own page with the team, period, and funding.
 
-### Caregiver Strain in Gastrointestinal Chronic Complex Conditions (GI CCCs)
+## Intestinal Failure Outcomes {#out-if}
 
-::: {.project-card}
-**Status:** Active | **Funding:** *To be added*
+Clinical and translational work on outcomes in pediatric intestinal failure and home parenteral nutrition: registries, industry trials, and investigator-initiated studies.
 
-Families caring for children with GI CCCs face unique challenges including complex medical regimens, frequent hospitalizations, and significant lifestyle modifications. This project aims to:
-
-- Develop and validate instruments to measure caregiver strain
-- Identify modifiable factors associated with caregiver strain
-- Design interventions to reduce caregiver strain
-
-**Key Methods:** Survey development, psychometric validation, mixed methods
+::: {#list-out-if}
 :::
 
----
+## Patient- and Caregiver-Reported Outcomes {#pro-gi}
 
-### Clinical Outcomes in Pediatric Short Bowel Syndrome
+Development, validation, and application of patient- and caregiver-reported outcome measures across pediatric GI conditions.
 
-::: {.project-card}
-**Status:** Active | **Funding:** *NA*
-
-Leveraging multi-center registry data to understand long-term outcomes in children with short bowel syndrome. Research questions include:
-
-- Predictors of intestinal adaptation and enteral autonomy
-- Risk factors for complications including catheter-related bloodstream infections
-- Health-related quality of life outcomes
-
-**Key Methods:** Cohort studies, survival analysis, 
+::: {#list-pro-gi}
 :::
 
----
+## Obesity and Hepatobiliary Disease {#ob-hep}
 
-## Data Analysis Portfolio
+Pediatric obesity, GLP-1 exposure, and gallstone and hepatobiliary outcomes.
 
-### Interactive Visualizations
-
-*Coming soon* - Interactive data visualizations and dashboards demonstrating analytical capabilities.
-
----
-
-### Code & Reproducibility
-
-Selected code repositories and reproducible research materials:
-
-::: {.callout-note appearance="minimal" icon=false}
-**GitHub Repository**
-Analysis code for published research projects.
-[View on GitHub](https://github.com/agawu-lab){.btn .btn-sm .btn-outline-primary}
+::: {#list-ob-hep}
 :::
 
----
+## Future Area of Research {#future}
 
-## Tools & Methods
+### Non-Invasive Measurement of GI Physiology {#img-gi}
+
+Developing and validating low-impact methods to assess gastrointestinal function in pediatric patients.
+
+## Methods and tools
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
-### Statistical Analysis
+### Statistical analysis
 - R / RStudio
 - Stata
 
-### Machine Learning
+### Machine learning
 - tidymodels
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-### Data Visualization
+### Data visualization
 - ggplot2
 - Shiny
 - Quarto
 
-### Other Tools
+### Other tools
 - REDCap
 - Git/GitHub
 - SQL
@@ -86,10 +78,4 @@ Analysis code for published research projects.
 
 :::
 
----
-
-## Collaborations
-
-We welcome collaborations with researchers, clinicians, and patient advocates interested in improving outcomes for children with GI CCCs and their families.
-
-Interested in collaborating? [Contact us](about.qmd#contact).
+Analysis code for published projects is on [GitHub](https://github.com/agawu-lab).

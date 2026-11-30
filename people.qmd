@@ -1,0 +1,18 @@
+---
+title: "People"
+subtitle: "The team behind the work"
+toc: false
+page-layout: full
+listing:
+  id: people-list
+  contents: data/people.yml
+  template: _templates/people.ejs
+  sort: false
+---
+
+::: {#people-list}
+:::
+
+## Join us
+
+We welcome inquiries from medical students, residents, and fellows interested in pediatric GI epidemiology and outcomes research. See [how to get in touch](about.qmd#for-prospective-trainees).

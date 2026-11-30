@@ -1,0 +1,29 @@
+# One entry per tool. Order here is the order on the page.
+# features: list of {name, detail} shown under "Key features"
+# technical: short paragraph shown under "Technical details"
+# links: list of {label, url}; the first is shown as the main button
+
+- name: "PedsGI Calc"
+  tagline: "Pediatric GI and intestinal rehabilitation calculators in one place."
+  summary: "A free web app that gathers the calculations we reach for on rounds and in clinic: fluids, growth, parenteral nutrition, energy needs, GI bleeding scores, and more."
+  features:
+    - name: "Fluids, Intake and Output"
+      detail: "Holliday-Segar maintenance fluids, nutritional intake, and intestinal output."
+    - name: "Growth and Nutrition"
+      detail: "Weight velocity, MUAC, WHO, CDC and Fenton z-scores, corrected age, Waterlow classification, and ideal body weight."
+    - name: "TPN"
+      detail: "Glucose infusion rate, amino acid and lipid dosing, osmolarity, cycling, calcium-phosphate compatibility, a lab monitoring protocol, and a full TPN builder."
+    - name: "GMFCS"
+      detail: "A classification helper and growth charts for children with cerebral palsy."
+    - name: "Energy and Protein Requirements"
+      detail: "Protein requirements, WHO energy equations, and the Schofield equation."
+    - name: "GI Bleeding"
+      detail: "Pediatric Sheffield score, Glasgow-Blatchford score, and an endoscope selection guide."
+    - name: "Surgical"
+      detail: "Pediatric DUCT score, and intestinal length with percent remaining."
+    - name: "Rarely Used"
+      detail: "Corrected calcium, anion gap, Schwartz GFR, PELD score, and fluid, sodium and potassium replacement."
+  technical: "A single-page web app that runs in the browser on a phone, tablet or computer. It is a clinical decision support tool, not a substitute for clinical judgment: verify all calculations independently. No patient data is stored or transmitted."
+  links:
+    - label: "Open PedsGI Calc"
+      url: "https://calc.agawulab.com/"

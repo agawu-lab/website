@@ -1,0 +1,188 @@
+# One entry per abstract, poster, or oral presentation. Newest first.
+# kind: Poster, Oral presentation, or Abstract
+# status: leave blank once presented (e.g. "Upcoming" before the meeting)
+# abstract: paste the abstract text to show a "Read abstract" toggle (optional)
+# pdf: path to the poster PDF in posters/files/, e.g. "posters/files/2026-aap-cgsq-sf11.pdf" (optional)
+# project: slug of a page in projects/ so the entry also appears on that project page (optional)
+
+- year: 2026
+  kind: "Poster"
+  status: "Upcoming"
+  title: "Validity of caregiver strain questionnaire in chronic GI disease"
+  authors: "Agawu A, Lei B, Durazo-Arvizu R, Frey MR, Kelley-Quon L"
+  venue: "NASPGHAN Annual Meeting"
+  abstract: ""
+  pdf: ""
+  project: "caregiver-outcomes"
+  project-title: "Caregiver-Centered IF Outcomes"
+
+- year: 2026
+  kind: "Poster"
+  status: "Upcoming"
+  title: "Association between caregiver strain and healthcare utilization"
+  authors: "Agawu A, Lei B, Durazo-Arvizu R, Frey MR, Kelley-Quon L"
+  venue: "NASPGHAN Annual Meeting"
+  abstract: ""
+  pdf: ""
+  project: "caregiver-outcomes"
+  project-title: "Caregiver-Centered IF Outcomes"
+
+- year: 2026
+  kind: "Poster"
+  status: "Upcoming"
+  title: "Outcomes of non-variceal GI bleeding: a single center experience"
+  authors: "Yeshoua B, Agawu A, Visnagra K, Khalessi Hosseini P, Verma N, Alharbi O"
+  venue: "NASPGHAN Annual Meeting"
+  abstract: ""
+  pdf: ""
+
+- year: 2026
+  kind: "Poster"
+  title: "Content validity of CGSQ-SF11 questionnaire"
+  authors: "Agawu A, Lei B, Durazo-Arvizu R, Frey MR, Kelley-Quon L"
+  venue: "American Academy of Pediatrics National Conference & Exhibition"
+  abstract: ""
+  pdf: ""
+  project: "caregiver-outcomes"
+  project-title: "Caregiver-Centered IF Outcomes"
+
+- year: 2026
+  kind: "Oral presentation"
+  title: "From Stones To Solutions: How SMOFlipid Changed Cholecystectomy Trends In Kids With Short Bowel Syndrome"
+  authors: "Otaibi B, Kelley-Quon L, Agawu A"
+  venue: "American College of Surgeons Clinical Congress"
+  abstract: ""
+  pdf: ""
+
+- year: 2026
+  kind: "Abstract"
+  title: "SMOF lipid approval and cholecystectomy rates in pediatric intestinal failure"
+  authors: "Otaibi B, Kelley-Quon L, Agawu A"
+  venue: "The Saban Research Institute Science Day"
+  abstract: ""
+  pdf: ""
+
+- year: 2025
+  kind: "Abstract"
+  title: "A qualitative analysis of at-home central venous catheter (CVC) care by caregivers of children with intestinal failure"
+  authors: "Agawu A, Caesar R, Frey M, Kelley-Quon L"
+  venue: "Translational Science Meeting"
+  abstract: ""
+  pdf: ""
+
+- year: 2022
+  kind: "Abstract"
+  title: "Cross-sectional and longitudinal ascertainment of patients with IBD's perceptions and experiences during COVID-19: CLAPPED COVID-19"
+  authors: "Lee H, Agawu A, Long MD, Weisbein L, Zhang X, Kappelman M, Bewtra M"
+  venue: "Digestive Disease Week"
+  abstract: ""
+  pdf: ""
+
+- year: 2022
+  kind: "Abstract"
+  title: "Association Between Episodic Cough and Wheeze and Health Care Utilization in Adults with Sickle Cell Disease"
+  authors: "Agawu A, Nortey N, Jacobs C, Zebrowski A, Lin M, Glassberg J"
+  venue: "American Thoracic Society International Conference"
+  abstract: ""
+  pdf: ""
+
+- year: 2022
+  kind: "Abstract"
+  title: "Long term outcomes of partial enteral nutrition therapy in children with Crohn's disease"
+  authors: "Vellanki S, Borcich A, Agawu A, Stoner N, Albenberg L"
+  venue: "Crohn's and Colitis Congress"
+  abstract: ""
+  pdf: ""
+
+- year: 2022
+  kind: "Abstract"
+  title: "Frequency and Change Patterns of Race and Other Demographic Data in the Electronic Medical Record"
+  authors: "Agawu A, Chaiyachati BH, Radack J, Duncan AF, Ellison A"
+  venue: "Pediatric Academic Societies"
+  abstract: ""
+  pdf: ""
+
+- year: 2018
+  kind: "Poster"
+  title: "Clinical and Laboratory Characteristics of Infants with Long-Term Exposure to Parenteral Nutrition"
+  authors: "Agawu A, Marti XL, Lin HC, Terry N"
+  venue: "NASPGHAN Annual Meeting"
+  abstract: ""
+  pdf: ""
+
+- year: 2018
+  kind: "Poster"
+  title: "A novel VPS33B mutation causing a mild phenotype of ARC syndrome"
+  authors: "Agawu A, Lin HC"
+  venue: "NASPGHAN Annual Meeting"
+  abstract: ""
+  pdf: ""
+
+- year: 2015
+  kind: "Poster"
+  title: "A historic cohort study of the influence of occupational and non-occupational exposure to asbestos"
+  authors: "Agawu A, Elahi S, Basta L, Vachani A, Emmett E, Barg F, Wiebe DJ"
+  venue: "American Public Health Association Annual Meeting"
+  abstract: ""
+  pdf: ""
+
+- year: 2015
+  kind: "Poster"
+  title: "Disparities in baseline magnetic resonance imaging (MRI) utilization and imaging characteristics for prostate cancer (PCa) patients"
+  authors: "Ajayi A, Rosen MA, Vapiwala N, Both S, Agawu A, Christodouleas JP, Bekelman JE, Tochner Z, Deville C"
+  venue: "Genitourinary Cancers Symposium"
+  abstract: ""
+  pdf: ""
+
+- year: 2015
+  kind: "Oral presentation"
+  title: "Disparities in HPV Vaccine Series Completion for Males"
+  authors: "Agawu A, Hanlon AL, Buttenheim AM, Song L, Fiks AG, Feemster KA"
+  venue: "Eastern Society for Pediatric Research"
+  location: "Philadelphia, PA"
+  abstract: ""
+  pdf: ""
+
+- year: 2015
+  kind: "Poster"
+  title: "Disparities in HPV Vaccine Series Completion for Males"
+  authors: "Agawu A, Hanlon AL, Buttenheim AM, Song L, Fiks AG, Feemster KA"
+  venue: "Pediatric Academic Societies Annual Meeting"
+  location: "San Diego, CA"
+  abstract: ""
+  pdf: ""
+
+- year: 2015
+  kind: "Poster"
+  title: "Factors important to medical students when ranking residency programs: the influence of URM status and gender"
+  authors: "Diaz T, Agawu A, Harris D, Cronholm PF, Harris MC, Higginbotham EJ"
+  venue: "AAMC Health Workforce Research Conference"
+  abstract: ""
+  pdf: ""
+
+- year: 2014
+  kind: "Poster"
+  title: "Characterization of asbestos exposure and associated mortality among residents of a small town"
+  authors: "Agawu A, Wiebe D, Basta L, Elahi S, Tian L, Xie J, Suo J, Emmett E, Vachani A, Barg F"
+  venue: "Superfund Research Program Annual Meeting"
+  location: "San Jose, CA"
+  abstract: ""
+  pdf: ""
+
+- year: 2012
+  kind: "Poster"
+  title: "Comparative Analysis of Gastrointestinal and Genitourinary Toxicity After High-Dose Intensity-Modulated Radiation Therapy with or Without Androgen Deprivation Therapy for Prostate Cancer"
+  authors: "Agawu A, Both S, Vapiwala N, Lin H, Tochner Z, Deville C"
+  venue: "American Radium Society Annual Meeting"
+  location: "Las Vegas, NV"
+  abstract: ""
+  pdf: ""
+
+- year: 2010
+  kind: "Poster"
+  title: "Development of a Novel in situ forming Tissue Engineering Scaffold"
+  authors: "Agawu A, Banerjee S, Desai AP, Sargeant TD, Stopek JB"
+  venue: "Society for Biomaterials Annual Meeting"
+  location: "Seattle, WA"
+  abstract: ""
+  pdf: ""

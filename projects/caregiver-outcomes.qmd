@@ -1,0 +1,19 @@
+---
+title: "Caregiver-Centered Intestinal Failure Outcomes"
+subtitle: "Developing and validating caregiver-reported outcome measures, including the CGSQ-SF11"
+description: "Developing and validating caregiver-reported outcome measures, including the CGSQ-SF11, for families of children with intestinal failure."
+categories: ["Patient- and Caregiver-Reported Outcomes"]
+study:
+  order: 1
+  theme: "Patient- and Caregiver-Reported Outcomes"
+  theme-anchor: pro-gi
+  role: "Principal Investigator"
+  funder: "NIH Loan Repayment Program"
+  awards:
+    - type: "Federal"
+      source: "NIH Loan Repayment Program"
+      number: ""
+      amount: ""
+---
+
+This project develops and validates caregiver-reported outcome measures for families of children with intestinal failure, including the Caregiver Strain Questionnaire Short Form (CGSQ-SF11).

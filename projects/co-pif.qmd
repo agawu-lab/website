@@ -1,0 +1,19 @@
+---
+title: "CO-PIF Research Repository"
+subtitle: "Clinical Outcomes in Pediatric Intestinal Failure"
+description: "A single-center registry and research repository of data and biospecimens from children with intestinal failure."
+categories: ["Intestinal Failure Outcomes"]
+study:
+  order: 2
+  theme: "Intestinal Failure Outcomes"
+  theme-anchor: out-if
+  role: "Principal Investigator"
+  funder: "NIH NCATS (KL2)"
+  awards:
+    - type: "Federal"
+      source: "NIH NCATS, through the SC CTSI KL2 Mentored Career Development Award"
+      number: "KL2TR001854"
+      amount: ""
+---
+
+Clinical Outcomes in Pediatric Intestinal Failure (CO-PIF) is a single-center registry and research repository of data and biospecimens from children with intestinal failure. It supports the group's studies of caregiver-reported outcomes and intestinal failure outcomes.

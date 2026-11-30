@@ -1,0 +1,15 @@
+---
+title: "Welcome to the Reader's Corner"
+description: "What to expect from our monthly article reviews and data visualization exercises."
+date: 2026-10-10
+categories: [Announcement]
+---
+
+The Reader's Corner is where we share what we are reading and what we are learning to draw.
+
+Each month we will post one of two things:
+
+- **An article review.** A short, structured read of one paper: what the authors asked, what they did, what they found, and what it means for our work.
+- **A data visualization exercise.** One public dataset, one question, and one chart, with the code, in the spirit of TidyTuesday.
+
+Check back next month for the first one.

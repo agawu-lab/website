@@ -1,0 +1,32 @@
+---
+title: "Short title of the review"
+description: "One sentence on why this paper is worth reading."
+date: 2026-11-01
+categories: [Article review]
+# Copy this file into posts/, rename it YYYY-MM-short-name.qmd, and fill it in.
+# Files that start with an underscore are not published.
+---
+
+## The paper
+
+Authors. Title. *Journal*. Year. [Read the paper](https://doi.org/)
+
+## Why we read it
+
+## What they asked
+
+## What they did
+
+Design, setting, participants, exposure or intervention, outcomes, analysis.
+
+## What they found
+
+## Strengths and limitations
+
+## What it means for our work
+
+## Questions for discussion
+
+1.
+2.
+3.

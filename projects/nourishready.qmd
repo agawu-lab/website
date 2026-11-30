@@ -1,0 +1,13 @@
+---
+title: "NourishReady"
+subtitle: "Disaster preparedness for families on home parenteral and enteral nutrition"
+description: "Co-designed disaster-preparedness education and a bug-out-bag intervention for families on home parenteral or enteral nutrition."
+categories: ["Intestinal Failure Outcomes"]
+study:
+  order: 5
+  theme: "Intestinal Failure Outcomes"
+  theme-anchor: out-if
+  role: "Principal Investigator"
+---
+
+A co-designed disaster-preparedness education program and bug-out-bag intervention for families of children on home parenteral or enteral nutrition.

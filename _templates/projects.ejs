@@ -1,0 +1,14 @@
+```{=html}
+<%
+const sorted = items.slice().sort((a, b) => ((a.study && a.study.order) || 99) - ((b.study && b.study.order) || 99));
+%>
+<div class="project-list">
+<% for (const item of sorted) { const s = item.study || {}; const meta = [s.role, s.period, s.funder].filter(Boolean); %>
+  <article class="project-card">
+    <h3 class="project-title"><a href="<%- item.path %>"><%- item.title %></a></h3>
+    <% if (item.description) { %><p class="project-desc"><%- item.description %></p><% } %>
+    <% if (meta.length) { %><p class="project-meta"><%- meta.join(" · ") %></p><% } %>
+  </article>
+<% } %>
+</div>
+```

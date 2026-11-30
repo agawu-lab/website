@@ -1,0 +1,8 @@
+# Shared settings for every project page.
+# The header (theme tag, role, period, funding, team) and the funding table
+# are generated from each page's `study:` front matter.
+toc: false
+template-partials:
+  - ../_partials/title-block.html
+filters:
+  - ../_filters/study.lua

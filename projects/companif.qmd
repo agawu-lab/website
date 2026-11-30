@@ -1,0 +1,21 @@
+---
+title: "CompanIF"
+subtitle: "Co-designing a home care work-system consult with caregivers of children with intestinal failure"
+description: "Co-designing a home care work-system consult, and the blueprint for delivering it, with caregivers and clinicians."
+categories: ["Intestinal Failure Outcomes"]
+study:
+  order: 1
+  theme: "Intestinal Failure Outcomes"
+  theme-anchor: out-if
+  role: "Principal Investigator"
+  period: "Dec 2026 – Dec 2028"
+  total: "$170,000"
+  funder: "NASPGHAN Foundation / Alcresta"
+  awards:
+    - type: "Foundation"
+      source: "NASPGHAN Foundation/Alcresta Research Award for the Study of Nutrition related to Fatty Acids, Short Bowel Syndrome & Intestinal Failure"
+      number: ""
+      amount: "$170,000"
+---
+
+CompanIF brings together caregivers of children with intestinal failure and their clinicians at the CHLA Intestinal Rehabilitation Center to co-design a home care work-system consult, built on the SEIPS 3.0 framework, and the blueprint for delivering it.

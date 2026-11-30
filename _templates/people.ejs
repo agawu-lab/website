@@ -1,0 +1,35 @@
+```{=html}
+<%
+const groups = [];
+for (const item of items) {
+  let g = groups.find(x => x.name === item.group);
+  if (!g) { g = { name: item.group, people: [] }; groups.push(g); }
+  g.people.push(item);
+}
+const initials = name => name.split(/\s+/).filter(w => /^[A-Z]/.test(w) && !/\.$/.test(w)).map(w => w[0]).filter((c, i, a) => i === 0 || i === a.length - 1).join("");
+%>
+<% for (const g of groups) { %>
+<section class="people-group">
+  <h2 id="<%- g.name.toLowerCase().replace(/[^a-z]+/g, '-') %>"><%- g.name %></h2>
+  <div class="people-grid">
+  <% for (const p of g.people) { %>
+    <article class="person">
+      <% if (p.photo) { %>
+      <img class="person-photo" src="<%- p.photo %>" alt="<%- p.name %>" loading="lazy">
+      <% } else { %>
+      <div class="person-photo person-initials" aria-hidden="true"><%- initials(p.name) %></div>
+      <% } %>
+      <div class="person-body">
+        <h3 class="person-name"><% if (p.link) { %><a href="<%- p.link %>"><%- p.name %></a><% } else { %><%- p.name %><% } %><% if (p.credentials) { %><span class="person-credentials">, <%- p.credentials %></span><% } %></h3>
+        <p class="person-role"><%- p.role %></p>
+        <% if (p.affiliation) { %><p class="person-affil"><%- p.affiliation %></p><% } %>
+        <% if (p.projects && p.projects.length) { %>
+        <p class="person-projects"><% for (const pr of p.projects) { %><a href="projects/<%- pr.slug %>.html"><%- pr.title %></a><% } %></p>
+        <% } %>
+      </div>
+    </article>
+  <% } %>
+  </div>
+</section>
+<% } %>
+```

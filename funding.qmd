@@ -1,0 +1,14 @@
+---
+title: "Funding"
+subtitle: "Current and past research support"
+toc: false
+page-layout: full
+listing:
+  id: funding-list
+  contents: data/funding.yml
+  template: _templates/funding.ejs
+  sort: false
+---
+
+::: {#funding-list}
+:::
