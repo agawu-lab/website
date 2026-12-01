@@ -36,3 +36,5 @@ __pycache__/
 .dev.vars*
 !.dev.vars.example
 !.env.example
+
+/.luarc.json
