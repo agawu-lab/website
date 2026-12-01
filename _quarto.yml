@@ -6,6 +6,9 @@ project:
     - "images/people/*"
     - "posters/files/*.pdf"
 
+shortcodes:
+  - _filters/last-updated.lua
+
 website:
   title: "Agawu Lab"
   description: "Measurement and Meaning in Gastrointestinal Chronic Complex Conditions (GI CCCs)"
@@ -51,7 +54,7 @@ website:
     center: |
       Visual identity: [ClearViz](https://github.com/cararthompson/clearviz) by [Cara Thompson](https://www.cararthompson.com/)
     right: |
-      Built with [Quarto](https://quarto.org)
+      Updated {{< last-updated >}} | Built with [Quarto](https://quarto.org)
 
   search: true
 
