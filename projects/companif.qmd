@@ -18,4 +18,4 @@ study:
       amount: "$170,000"
 ---
 
-CompanIF brings together caregivers of children with intestinal failure and their clinicians at the CHLA Intestinal Rehabilitation Center to co-design a home care work-system consult, built on the SEIPS 3.0 framework, and the blueprint for delivering it.
+CompanIF brings together caregivers of children with intestinal failure and their clinicians at the CHLA Intestinal Rehabilitation Center to co-design a home care work-system consult, built on the [SEIPS 2.0](https://pubmed.ncbi.nlm.nih.gov/24088063/) framework, and the blueprint for delivering it.

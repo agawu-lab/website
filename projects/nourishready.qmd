@@ -6,6 +6,8 @@ categories: ["Intestinal Failure Outcomes"]
 study:
   order: 5
   theme: "Intestinal Failure Outcomes"
+  team: 
+  - "Natalie Bui"
   theme-anchor: out-if
   role: "Principal Investigator"
 ---

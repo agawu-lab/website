@@ -44,38 +44,10 @@ Pediatric obesity, GLP-1 exposure, and gallstone and hepatobiliary outcomes.
 ::: {#list-ob-hep}
 :::
 
-## Future Area of Research {#future}
+## Future Area(s) of Research {#future}
 
 ### Non-Invasive Measurement of GI Physiology {#img-gi}
 
 Developing and validating low-impact methods to assess gastrointestinal function in pediatric patients.
-
-## Methods and tools
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-### Statistical analysis
-- R / RStudio
-- Stata
-
-### Machine learning
-- tidymodels
-:::
-
-::: {.g-col-12 .g-col-md-6}
-### Data visualization
-- ggplot2
-- Shiny
-- Quarto
-
-### Other tools
-- REDCap
-- Git/GitHub
-- SQL
-- LaTeX
-:::
-
-:::
 
 Analysis code for published projects is on [GitHub](https://github.com/agawu-lab).

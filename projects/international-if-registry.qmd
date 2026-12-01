@@ -8,8 +8,6 @@ study:
   theme: "Intestinal Failure Outcomes"
   theme-anchor: out-if
   role: "Site Principal Investigator"
-  team:
-    - "Parastou Khalessi Hosseini"
 ---
 
 An international registry of pediatric intestinal failure cases that supports comparative outcomes research.

@@ -1,14 +1,13 @@
 ---
 title: "Intestinal Failure Outcomes: Registry Analyses"
 subtitle: "Secondary analyses of outcomes in pediatric intestinal failure"
-description: "Secondary analyses of intestinal failure outcomes, including time to enteral autonomy and access to intestinal rehabilitation."
+description: "Secondary analyses of intestinal failure outcomes, including time to enteral autonomy"
 categories: ["Intestinal Failure Outcomes"]
 study:
   order: 3
   theme: "Intestinal Failure Outcomes"
   theme-anchor: out-if
   team:
-    - "Parastou Khalessi Hosseini"
   funder: "NIH Loan Repayment Program"
   awards:
     - type: "Federal"

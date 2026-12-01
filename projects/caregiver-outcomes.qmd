@@ -13,7 +13,7 @@ study:
     - type: "Federal"
       source: "NIH Loan Repayment Program"
       number: ""
-      amount: ""
+      amount: "$100000"
 ---
 
 This project develops and validates caregiver-reported outcome measures for families of children with intestinal failure, including the Caregiver Strain Questionnaire Short Form (CGSQ-SF11).

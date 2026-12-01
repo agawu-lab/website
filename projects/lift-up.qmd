@@ -13,7 +13,6 @@ study:
   team:
     - "Alaina P. Vidmar"
     - "Parastou Khalessi Hosseini"
-    - "Monna Wei"
   funder: "NIH NIDDK (UCLA LIFT-UP)"
   awards:
     - type: "Federal"
