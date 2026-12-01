@@ -1,58 +1,57 @@
 ---
 title: "Agawu Lab"
-subtitle: "Measurement and Meaning in Gastrointestinal Chronic Complex Conditions (GI CCCs)"
+subtitle: "Measurement of Clinical Outcomes in Pediatric Intestinal Failure (PIF) Gastrointestinal Chronic Complex Conditions (GI CCCs)"
 page-layout: full
 toc: false
 ---
 
-::: {.hero-section}
-::: {.hero-content}
-
+:::: hero-section
+::: hero-content
 # Welcome to the Agawu Lab
 
-We are a research group at **Children's Hospital Los Angeles** and **USC Keck School of Medicine** focused on improving clinical outcomes for children with Gastrointestinal Chronic Complex Conditions (GI CCCs).
+We are a research lab at **Children's Hospital Los Angeles** and **USC Keck School of Medicine** focused on improving clinical outcomes for children with *Pediatric Intestinal Failure (PIF)* and other *Gastrointestinal Chronic Complex Conditions (GI CCCs)*.
 
-[Explore Our Research](projects.qmd){.btn .btn-primary}
-[View Publications](publications.qmd){.btn .btn-outline-primary}
-
+[Explore Our Research](projects.qmd){.btn .btn-primary} [View Publications](publications.qmd){.btn .btn-outline-primary}
 :::
-:::
+::::
 
 ## Research Overview
 
-Our work combines **clinical epidemiology**, **caregiver-centered outcomes research**, and **data science** to understand and address the challenges facing pediatric patients with intestinal failure and their families.
+Our work combines **clinical epidemiology**, **patient-centered outcomes research**, and **data science** to understand and address the challenges facing pediatric patients with intestinal failure and their families.
 
 ### Current Research Areas
 
-::: {.grid .area-grid}
-
+:::::: {.grid .area-grid}
 ::: {.g-col-12 .g-col-md-4 .area-card}
-#### [Intestinal Failure Outcomes](projects.qmd#out-if)
+#### [Clinical Outcomes in Pediatric Intestinal Failure](projects.qmd#out-if)
+
 Clinical and translational work on outcomes in pediatric intestinal failure and home parenteral nutrition.
 :::
 
 ::: {.g-col-12 .g-col-md-4 .area-card}
 #### [Patient- and Caregiver-Reported Outcomes](projects.qmd#pro-gi)
-Developing, validating, and applying patient- and caregiver-reported outcome measures across pediatric GI conditions.
+
+Developing, validating, and applying patient- and caregiver-reported outcome measures in pediatric intestinal failure.
 :::
 
 ::: {.g-col-12 .g-col-md-4 .area-card}
-#### [Obesity and Hepatobiliary Disease](projects.qmd#ob-hep)
-Pediatric obesity, GLP-1 exposure, and gallstone and hepatobiliary outcomes.
-:::
+#### [Obesity and Gallstone Disease](projects.qmd#ob-hep)
 
+Measuring clinical outcomes in pediatric obesity and gallstone disease.
 :::
+::::::
 
 ### Future Area of Research
 
 ::: {.area-card .area-future}
 #### [Non-Invasive Measurement of GI Physiology](projects.qmd#img-gi)
-Developing and validating low-impact methods to assess gastrointestinal function in pediatric patients.
+
+Developing and validating non-invasive tools to measure intestial physiology.
 :::
 
 ## Recent News
 
-::: {.news-item}
+::: news-item
 [New · September 2026]{.news-label}
 
 ### CompanIF funded by the NASPGHAN Foundation/Alcresta Research Award
@@ -64,10 +63,9 @@ The two-year award supports co-designing a home care work-system consult with ca
 
 ## Principal Investigator
 
-::: {.grid}
-
+::::: grid
 ::: {.g-col-12 .g-col-md-4}
-![Dr. Atu Agawu](images/headshot.jpg){.rounded .img-fluid fig-alt="Dr. Atu Agawu"}
+![Dr. Atu Agawu](images/headshot.png){.rounded .img-fluid fig-alt="Dr. Atu Agawu"}
 :::
 
 ::: {.g-col-12 .g-col-md-8}

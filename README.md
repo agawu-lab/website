@@ -2,6 +2,22 @@
 
 Quarto website. Pushing to `main` rebuilds and publishes the site.
 
+## Where to edit each page
+
+| Menu item | Page text | Listed entries |
+|---|---|---|
+| Home | `index.qmd` | |
+| Research | `projects.qmd`; each project in `projects/` | |
+| People | `people.qmd` | `data/people.yml` |
+| Funding | `funding.qmd` | `data/funding.yml` |
+| Publications > Papers, chapters and patents | `publications.qmd` | |
+| Publications > Abstracts and posters | `posters.qmd` | `data/posters.yml` |
+| Tools | `tools.qmd` | `data/tools.yml` |
+| Reader's Corner | `readers-corner/index.qmd` | `readers-corner/posts/` |
+| About > About / CV | `about.qmd` / `cv.qmd` | |
+
+Any `.qmd` file whose name doesn't start with `_` is a page. Files and folders starting with `_` are templates and settings, not pages, and `docs/` holds rendered output: don't edit it.
+
 ## Updating content
 
 | To change | Edit |
