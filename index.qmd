@@ -1,6 +1,6 @@
 ---
 title: "Agawu Lab"
-subtitle: "Measurement of Clinical Outcomes in Pediatric Intestinal Failure (PIF) Gastrointestinal Chronic Complex Conditions (GI CCCs)"
+subtitle: "Measurement of Clinical Outcomes in Pediatric Intestinal Failure (PIF) and Other Gastrointestinal Chronic Complex Conditions (GI CCCs)"
 page-layout: full
 toc: false
 ---
@@ -23,7 +23,7 @@ Our work combines **clinical epidemiology**, **patient-centered outcomes researc
 
 :::::: {.grid .area-grid}
 ::: {.g-col-12 .g-col-md-4 .area-card}
-#### [Clinical Outcomes in Pediatric Intestinal Failure](projects.qmd#out-if)
+#### [Intestinal Failure Outcomes](projects.qmd#out-if)
 
 Clinical and translational work on outcomes in pediatric intestinal failure and home parenteral nutrition.
 :::
@@ -35,7 +35,7 @@ Developing, validating, and applying patient- and caregiver-reported outcome mea
 :::
 
 ::: {.g-col-12 .g-col-md-4 .area-card}
-#### [Obesity and Gallstone Disease](projects.qmd#ob-hep)
+#### [Obesity and Hepatobiliary Disease](projects.qmd#ob-hep)
 
 Measuring clinical outcomes in pediatric obesity and gallstone disease.
 :::
@@ -46,7 +46,7 @@ Measuring clinical outcomes in pediatric obesity and gallstone disease.
 ::: {.area-card .area-future}
 #### [Non-Invasive Measurement of GI Physiology](projects.qmd#img-gi)
 
-Developing and validating non-invasive tools to measure intestial physiology.
+Developing and validating non-invasive tools to measure intestinal physiology.
 :::
 
 ## Recent News

@@ -16,4 +16,4 @@ study:
       amount: ""
 ---
 
-Clinical Outcomes in Pediatric Intestinal Failure (CO-PIF) is a single-center research registry from children with intestinal failure. It supports the group's studies of caregiver-reported outcomes and intestinal failure outcomes.
+Clinical Outcomes in Pediatric Intestinal Failure (CO-PIF) is a single-center research registry of data and biospecimens from children with intestinal failure. It supports the group's studies of caregiver-reported outcomes and intestinal failure outcomes.

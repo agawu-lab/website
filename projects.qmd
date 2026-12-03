@@ -44,7 +44,7 @@ Pediatric obesity, GLP-1 exposure, and gallstone and hepatobiliary outcomes.
 ::: {#list-ob-hep}
 :::
 
-## Future Area(s) of Research {#future}
+## Future Area of Research {#future}
 
 ### Non-Invasive Measurement of GI Physiology {#img-gi}
 

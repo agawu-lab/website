@@ -22,7 +22,7 @@ USC Keck School of Medicine
 
 Dr. Agawu is a pediatric gastroenterologist and clinical epidemiologist specializing in the care of children with intestinal failure. He completed his undergraduate studies in Biomedical Engineering at Yale University, followed by his MD, MPH, and MSCE at the Perelman School of Medicine at the University of Pennsylvania.
 
-He completed his pediatric residency and fellowship in pediatric gastroenterology at Children's Hospital of Philadelphia, including T32 training in clinical epidemiology. He subsequently completed an Advanced Pediatric Nutrition Fellowship at Children's Hospital Los Angeles and is currently a KL2 Mentored Career Development Scholar through the Southern California Clinical Translational Science Institute (SC CTSI).
+He completed his pediatric residency and fellowship in pediatric gastroenterology at Children's Hospital of Philadelphia, including T32 training in clinical epidemiology. He subsequently completed an Advanced Pediatric Nutrition Fellowship at Children's Hospital Los Angeles and is currently a KL2 Mentored Career Development Scholar through the Southern California Clinical and Translational Science Institute (SC CTSI).
 
 His research focuses on understanding and improving clinical outcomes for children with intestinal failure, with particular emphasis on measuring and addressing the burden experienced by caregivers. He employs epidemiological methods and data science approaches to analyze large-scale clinical data and develop evidence-based interventions.
 :::
@@ -70,8 +70,8 @@ His research focuses on understanding and improving clinical outcomes for childr
 |-------|----------|-------------|
 | 2018-2019 | Attending Physician – Hospitalist Physician Team | Division of General Pediatrics, Children's Hospital of Philadelphia |
 | 2018-2019 | Emergency Department Pediatrician | Division of Emergency Medicine, Children's Hospital of Philadelphia |
-| 2023-2024 | Moonlighting Physician | Division of Hospital Medicine, Children's Hospital of Los Angeles |
-| 2023-present | Attending Physician | Division of Gastroenterology, Hepatology and Nutrition, Children's Hospital of Los Angeles |
+| 2023-2024 | Moonlighting Physician | Division of Hospital Medicine, Children's Hospital Los Angeles |
+| 2023-present | Attending Physician | Division of Gastroenterology, Hepatology and Nutrition, Children's Hospital Los Angeles |
 
 ---
 
